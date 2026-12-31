@@ -1,5 +1,7 @@
 # Heroes — Intelligent Mail & Workspace
 
+Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA)
+
 Template frontend responsif untuk dasbor email, webinar, jadwal, dan tugas. Dibuat dengan JavaScript, Tailwind CSS, dan Chart.js; tidak memerlukan akun, server aplikasi, atau kunci API.
 
 **[Buka demo publik](https://laluarifta.github.io/heroes_intelligent_mail_workspace-/)** · **[Gunakan sebagai template](https://github.com/LALUARIFTA/heroes_intelligent_mail_workspace-/generate)**
